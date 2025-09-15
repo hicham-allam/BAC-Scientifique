@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer components {
+  /*body {
+    @apply bg-[black]/85;
+  }
+  */
+  .btn-primary {
+      @apply py-1.5 px-3 text-center bg-blue-700 rounded-md text-white;
+  }
+  
+  .bg-c1 {@apply bg-gray-700;}
+  .text-c1 {@apply text-gray-700;}
+  .bg-c2 {@apply bg-red-600;}
+  .text-c2{@apply text-red-600;}
+}
